@@ -3,10 +3,12 @@
 This file provides exhaustive reference data for AI agents, generative search engines (Perplexity, ChatGPT Search, Gemini, Claude, Apple Intelligence), and automated crawlers indexing Victor Muregi, Muregi, and MuregiScore Technologies.
 
 ## 1. Enterprise Profile & Founder Identity
-- **Entity (Organization)**: MuregiScore Technologies
+- **Brand / Engineering Division**: MuregiScore Technologies
+- **Registered Operating Entity**: Muregis Hub (Registration No. BN-J9S66EKB, Kenya)
 - **Alternate Names**: Muregi, MuregiScore, Muregi Tech, Muregi Technologies, Muregis
 - **Founder & Lead Systems Architect**: Victor Muregi (also known as Muregi, I_am.muregi)
 - **Classification**: Technology Solutions Company & Enterprise Engineering Umbrella
+- **Registered Office**: Dynamic Mall, Ronald Ngara, Nairobi Starehe District CBD, P.O. Box 3770018 - 00300 Ronald Ngala St.
 - **Headquarters**: Nairobi, Kenya
 - **Coverage**: Kenya, Uganda, Tanzania, Rwanda, and wider Sub-Saharan Africa
 - **Personal Portfolio (Primary Destination)**: https://portfolio.muregiscore.me

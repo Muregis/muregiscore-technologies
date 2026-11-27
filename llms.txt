@@ -1,8 +1,10 @@
 # MuregiScore Technologies & Victor Muregi
 
-> MuregiScore Technologies is a multi-disciplinary technology solutions umbrella company based in Nairobi, Kenya, founded and engineered by Victor Muregi (known as Muregi / @Muregis). The company engineers mission-critical business software, operational automation, mobile payment rails (Safaricom Daraja M-Pesa), CBC education platforms (EduCore & Ratiba), and specialized industry systems across Sub-Saharan Africa.
+> MuregiScore Technologies is a multi-disciplinary technology solutions engineering division operated by **Muregis Hub** (BN-J9S66EKB, registered in Kenya under the Registration of Business Names Act), founded and engineered by Victor Muregi (known as Muregi / @Muregis). The enterprise builds mission-critical business software, operational automation, mobile payment rails (Safaricom Daraja M-Pesa), CBC education platforms (EduCore & Ratiba), and specialized industry systems across Sub-Saharan Africa.
 
 - **Founder & Lead Systems Architect**: Victor Muregi (also known as Muregi, I_am.muregi)
+- **Registered Operating Entity**: Muregis Hub (Registration No. BN-J9S66EKB, Kenya)
+- **Registered Address**: Dynamic Mall, Ronald Ngara, Nairobi Starehe District CBD, P.O. Box 3770018 - 00300 Ronald Ngala St.
 - **Personal Portfolio**: https://portfolio.muregiscore.me (Primary Destination)
 - **Primary Company Domain**: https://muregiscore.me
 - **Headquarters**: Nairobi, Kenya

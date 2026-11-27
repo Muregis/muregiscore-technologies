@@ -3,7 +3,7 @@
 A responsive, high-performance corporate website presenting **MuregiScore Technologies** as a multi-disciplinary technology solutions umbrella company that builds mission-critical business software, automates operations, integrates mobile payment rails, and delivers tailored digital platforms across Africa.
 
 ## Business Positioning & Umbrella Structure
-MuregiScore Technologies is the umbrella enterprise housing six specialized engineering divisions:
+MuregiScore Technologies is an engineering division operated by **Muregis Hub** (BN-J9S66EKB, registered in Kenya under the Registration of Business Names Act). It houses six specialized engineering divisions:
 
 | Division | What it covers | Flagship Implementations |
 |---|---|---|
@@ -55,8 +55,10 @@ MuregiScore Technologies is the umbrella enterprise housing six specialized engi
 - `assets/` — Brand identity, crest medallions, and favicon assets.
 
 ## Direct Consultation Channels
-- **WhatsApp**: [0783 541 086](https://wa.me/254783541086)
+- **Operating Entity**: Muregis Hub (Registration No. BN-J9S66EKB)
+- **WhatsApp / Direct**: [0783 541 086](https://wa.me/254783541086)
 - **Email**: [i.am.muregi@gmail.com](mailto:i.am.muregi@gmail.com)
+- **Registered Office**: Dynamic Mall, Ronald Ngara, Nairobi Starehe District CBD · P.O. Box 3770018 - 00300 Ronald Ngala St.
 - **Headquarters**: Nairobi, Kenya · Deploying software and systems across Africa
 
 ## Deploy on Vercel
